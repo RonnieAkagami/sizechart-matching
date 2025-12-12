@@ -1,0 +1,1 @@
+This project provides a configurable and automated pipeline for processing product data and generating updated image outputs. The workflow operates on two external Excel sheets and executes a sequence of transformations to produce final results in a consistent, SKU-aligned format.

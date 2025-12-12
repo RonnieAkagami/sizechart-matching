@@ -1,0 +1,17 @@
+go through the 2 excel sheets. they have multiple sheets inside them.
+
+so what i have to do is, if you see the "Size Chart.xlsx" it has mulitple sheets inside called "Sweatshirts", "Heels", "Nightsuits" and so on. and each of these sheets have sku's with style id's. all the rows containing one style_id are the same sku, and they are arranged in multiple rows to hihlight the different variants of the same sku. 
+and the "Product Details.xlsx" contains the same sub-sheets as the size chart, with the skus in one row.
+
+
+so what i want you to help me with is, design a python code which works in this way:
+
+1. open the "Size Chart.xlsx", and navigate to the first sub-sheet present in the sizechart.
+2. once that is done, navigate to the same sub-sheet in the "Product Details.xlsx".
+3. now find the sku "styleId" on the size chart, it might have multiple rows.
+4. so the "Product Details.xlsx" is the main sheet, and what should be done is, in the size chart, starting from the "Brand Size" column, all the columns should be updated in the main sheet with the exact same names, for example: the values in the "Brand Size" column in size chart must be updated in the product detail chart.
+5. right now in the "Size Chart" sheet each sku has multiple rows, with multiple sizes for each of the siz columns. so in the main sheet, the size data from these multiple columns should be put in one row. for example: brand size column with styleId 37419711 has 4 rows with different sizes. so in the main sheet, it should be put in the single row under the same column like this ["16in","17in","24in","36in"]
+6. make a new excel sheet with these changes.
+
+
+i hope you have understood my requirements and if you have any doubts please clarify with me.
