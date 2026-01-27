@@ -1,0 +1,33 @@
+alright so i need your help with a python script.
+i will be explaining all the use cases that i want in the script below.
+
+i am attaching 2 excel sheets and the script i am currently using to merge them.
+
+so currently what i am doing is:
+
+1. go through the 2 excel sheets. they have multiple sheets inside them.
+
+so what i have to do is, if you see the "sku.xlsx" it has mulitple sheets inside called "Sweatshirts", "Heels", "Nightsuits" and so on. and each of these sheets have sku's with style id's. all the rows containing one style_id are the same sku, and they are arranged in multiple rows to hihlight the different variants of the same sku. 
+and the "style.xlsx" contains the same sub-sheets as the size chart, with the skus in one row.
+
+
+so what i want you to help me with is, design a python code which works in this way:
+
+1. open the "sku.xlsx", and navigate to the first sub-sheet present in the sizechart.
+2. once that is done, navigate to the same sub-sheet in the "Product Details.xlsx".
+3. now find the sku "styleId" on the size chart, it might have multiple rows.
+4. so the "style.xlsx" is the main sheet, and what should be done is, in the size chart, starting from the "Brand Size" column, all the columns should be updated in the main sheet with the exact same names, for example: the values in the "Brand Size" column in size chart must be updated in the product detail chart.
+5. right now in the "Size Chart" sheet each sku has multiple rows, with multiple sizes for each of the siz columns. so in the main sheet, the size data from these multiple columns should be put in one row. for example: brand size column with styleId 37419711 has 4 rows with different sizes. so in the main sheet, it should be put in the single row under the same column like this ["16in","17in","24in","36in"]
+6. make a new excel sheet with these changes.
+
+
+now what i want the new script to do is:
+
+1. it should essentially do the same merging, but there is a catch.
+2. the data from all the tabs needs to be printed on just one sheet instead of being segregated into the separate sheets.
+3. and you can eliminate the tab called "masterdata".
+4. so let us say, the first sheet contains 59 columns, and the second tab contains 79 columns, and out of these 79 columns, there are many columns which are common to both the sheets. and so on with respect to the third tab. so what i want is, all the data that is common to the tabs are all written row by row under the same column name irrespective of case sensitivity and whitespaces. for example : tab 1 has "Country of Origin" and tab 2 has "CountryOfOrigin" and tab 3 has "country of origin" so they must all be under the same column in the main sheet.
+5. and the columns which are not present in the first tab and they are present in the second tab, these must be written as new column in the mains sheet and again the corresponding data pertaining to that column in the other tabs should be mapped to that column.
+6. the column mapping should be perfect, and i do not want any floating columns.
+
+i hope you understood what i require and can give me the new updated script as i require. if you have any doubts, please clarify them before generating the main script.
